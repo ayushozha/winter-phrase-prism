@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Phrase Prism · Literal or figurative?</title><link rel="stylesheet" href="style.css"><link rel="icon" href="mark.svg"></head>
+<body><main><header><strong><img alt="" width="34" height="34" src="mark.svg">Phrase Prism</strong><button id="reset">Reset</button></header>
+<h1>Literal or figurative?</h1><p>How literal is a compound in this sentence? Compare its context to labeled examples on a zero-to-five scale.</p><div class="grid"><section id="inputs"><label for="compound">Compound</label><input id="compound" value="glass ceiling">
+<label for="context">Sentence</label><textarea spellcheck="false" rows="2" id="context">Rain fell on the glass ceiling above the atrium.</textarea>
+<label for="refs">Teaching examples · score | surrounding words</label><textarea spellcheck="false" rows="5" id="refs">5 | atrium rain transparent roof
+4 | window roof museum
+0 | workplace promotion barriers
+1 | executive roles promotion</textarea><div class="row"><button id="change" class="primary">Try another context</button><button id="export">Save JSON</button></div></section><section id="panel" aria-live="polite"><h2 id="headline"></h2><div id="output"></div></section></div><details><summary>Method and limitations</summary><p>The estimator removes the target expression, compares remaining words against labeled contexts using cosine similarity and weights example scores by similarity. It declines an estimate when no words match. The examples and ratings are illustrative, not human judgments from the competition. Official benchmarking requires training examples and conversion to the organizers’ evaluation format.</p></details></main><script type="module" src="app.mjs"></script></body></html>

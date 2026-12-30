@@ -1,0 +1,7 @@
+{
+  "name": "Phrase Prism",
+  "pitch": "How literal is a compound in this sentence? Compare its context to labeled examples on a zero-to-five scale.",
+  "event": "SemEval 2027 Task 5 · ComPartMent",
+  "eventUrl": "https://sites.google.com/view/semeval-compartment",
+  "film": true
+}
